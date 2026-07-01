@@ -1,0 +1,98 @@
+canonical_identifier: bkk:krp/KR6w0027/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0027/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 百法問答聞書抄
+  identifiers:
+    krp: KR6w0027
+    cbeta: D27n8883
+    cbeta_old_id: D27n8883
+    authorityid: CA0008026
+    json_key: D8883
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D27/D27n8883.xml
+    old_id: D27n8883
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0027_000-D.yaml, hash: 'sha256:738c83374916e2d30757822413dd0a0d1b81e1e47efb1ce6ecd551b7338c94a6'}
+  - {seq: 1, filename: KR6w0027_001-D.yaml, hash: 'sha256:ce64885c1a04472ad32822807ba65d236dec6c9ff1a15864ac2e0c87c15d5fe9'}
+  - {seq: 2, filename: KR6w0027_002-D.yaml, hash: 'sha256:362385dcc159daa04947db115d49b6920b3862c558d45a01cf05cac0792b3e02'}
+  - {seq: 3, filename: KR6w0027_003-D.yaml, hash: 'sha256:eab055f7f44cbba5cce6e606c1aed2f7c1aaceaadfc2d64dbac00ffbff6a1770'}
+  - {seq: 4, filename: KR6w0027_004-D.yaml, hash: 'sha256:f130f1b003e0ed8b4dec40d6f7a6d1a392ee8a0d8b8007bc16c24918044a96b4'}
+  - {seq: 5, filename: KR6w0027_005-D.yaml, hash: 'sha256:39076b6e97a139aa3766d513912266b681041f678f7405c88c98b54c2e152177'}
+  - {seq: 6, filename: KR6w0027_006-D.yaml, hash: 'sha256:6f922f0bf591120662798c07c59725b275c2caef333d9a2f04117cf52d77398d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0027_000-D.markers.yaml, hash: 'sha256:c8ec4a9b673d68c2853439dc6b132ce11aaa32170ab1e82c8edb15d96106c7fd'}
+  - {seq: 1, role: markers, filename: assets/KR6w0027_001-D.markers.yaml, hash: 'sha256:ddccaa71b1d400c89f7c3a09366fac1ac50eb1c0a81d5022c56311d57ecb0fba'}
+  - {seq: 2, role: markers, filename: assets/KR6w0027_002-D.markers.yaml, hash: 'sha256:56d8952486e249d51529b78027fec092d4dbb57e7739779e05e30fd91f105a99'}
+  - {seq: 3, role: markers, filename: assets/KR6w0027_003-D.markers.yaml, hash: 'sha256:5f839e15d8673cfa385d24f2bc7a539a4a8a46e61e21fade13a869bb6e8a96b8'}
+  - {seq: 4, role: markers, filename: assets/KR6w0027_004-D.markers.yaml, hash: 'sha256:7b7976f25982c843329799df3cca785fd46746d48b62979bc568ca43b52f0549'}
+  - {seq: 5, role: markers, filename: assets/KR6w0027_005-D.markers.yaml, hash: 'sha256:03b2496596c8a828312597c9bacaed943407600839201cce2a1855ade7ba620d'}
+  - {seq: 6, role: markers, filename: assets/KR6w0027_006-D.markers.yaml, hash: 'sha256:a726410b3e50f3d5392f6851e21a29ef4adfc9df90b69bcc1dead66faa5462d5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6w0027_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 18751
+  label: 百法問󷨽聞書抄第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6w0027_D_002-juan-start
+    span:
+    - body
+    - 0
+    - 9132
+  label: 百法問󷨽聞書抄第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0027_D_003-juan-start
+    span:
+    - body
+    - 0
+    - 12152
+  label: 百法問󷨽聞書抄第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6w0027_D_004-juan-start
+    span:
+    - body
+    - 0
+    - 11761
+  label: 百法問󷨽聞書抄第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6w0027_D_005-juan-start
+    span:
+    - body
+    - 0
+    - 11053
+  label: 百法問󷨽聞書抄第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6w0027_D_006-juan-start
+    span:
+    - body
+    - 0
+    - 8196
+  label: 百法問󷨽聞書抄第六
+  type: juan
+  level: 1
+hash: sha256:19efcaf91d1706ac7f5199a19d801f7710bcd2cdb3b4cd82ad74d5716eebd57f

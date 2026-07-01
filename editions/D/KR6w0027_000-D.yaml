@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6w0027/d/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 百法問答聞書抄
+  edition:
+    short: d
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D27/D27n8883.xml
+    old_id: D27n8883
+hash: sha256:738c83374916e2d30757822413dd0a0d1b81e1e47efb1ce6ecd551b7338c94a6
