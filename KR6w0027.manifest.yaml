@@ -19,19 +19,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6w0027_000.yaml, hash: 'sha256:738c83374916e2d30757822413dd0a0d1b81e1e47efb1ce6ecd551b7338c94a6'}
-  - {seq: 1, filename: KR6w0027_001.yaml, hash: 'sha256:31970a744278c7b95fd26c8bb4496dd0b1e1b25183cc5c2c0c4b7f00eb125992'}
-  - {seq: 2, filename: KR6w0027_002.yaml, hash: 'sha256:3ba9f7018de7f0352434ba3d1e6d7addde4a31ec3c749c3fc399609e74282245'}
-  - {seq: 3, filename: KR6w0027_003.yaml, hash: 'sha256:ca15e48b1750f174fc548402fdc56c8f71b265580f9de87e3b7996045fcd23e0'}
-  - {seq: 4, filename: KR6w0027_004.yaml, hash: 'sha256:673fb8b454d64c18b2f33a561d6d45729a76edb00e203c74054069256e39911d'}
-  - {seq: 5, filename: KR6w0027_005.yaml, hash: 'sha256:b5f64d9395fae31c06e27c65b90df84964b9d6e67d46eb99d41cafea336d558a'}
-  - {seq: 6, filename: KR6w0027_006.yaml, hash: 'sha256:e4c42a1ac819a63060d29f9e4a8d81cf5239957c1ba55d72ddd34fea14a12d4e'}
+  - {seq: 1, filename: KR6w0027_001.yaml, hash: 'sha256:ce64885c1a04472ad32822807ba65d236dec6c9ff1a15864ac2e0c87c15d5fe9'}
+  - {seq: 2, filename: KR6w0027_002.yaml, hash: 'sha256:362385dcc159daa04947db115d49b6920b3862c558d45a01cf05cac0792b3e02'}
+  - {seq: 3, filename: KR6w0027_003.yaml, hash: 'sha256:eab055f7f44cbba5cce6e606c1aed2f7c1aaceaadfc2d64dbac00ffbff6a1770'}
+  - {seq: 4, filename: KR6w0027_004.yaml, hash: 'sha256:f130f1b003e0ed8b4dec40d6f7a6d1a392ee8a0d8b8007bc16c24918044a96b4'}
+  - {seq: 5, filename: KR6w0027_005.yaml, hash: 'sha256:39076b6e97a139aa3766d513912266b681041f678f7405c88c98b54c2e152177'}
+  - {seq: 6, filename: KR6w0027_006.yaml, hash: 'sha256:6f922f0bf591120662798c07c59725b275c2caef333d9a2f04117cf52d77398d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6w0027_001.markers.yaml, hash: 'sha256:9168386b4d1b0803a350ceedb5e8d39816885dc24031617ab185749ea87bfaed'}
-  - {seq: 2, role: markers, filename: assets/KR6w0027_002.markers.yaml, hash: 'sha256:060719e92172b3bd1a36a585e1328a563fdf81b4c88949032e62640311bde7ce'}
-  - {seq: 3, role: markers, filename: assets/KR6w0027_003.markers.yaml, hash: 'sha256:188cdcc4b63824064fc857417d05e2403330e26ac9b654683a450e49522d3f61'}
-  - {seq: 4, role: markers, filename: assets/KR6w0027_004.markers.yaml, hash: 'sha256:e093d7e51c08ce063d9d12623e58d13ba3e145349921eef7fb6053f273692a5d'}
-  - {seq: 5, role: markers, filename: assets/KR6w0027_005.markers.yaml, hash: 'sha256:2534a9375dab28410a70a852001dc53c84e58cd2c649fb7931a97caef84dc04a'}
-  - {seq: 6, role: markers, filename: assets/KR6w0027_006.markers.yaml, hash: 'sha256:da1196dc371031aefd24c5a73f58f50910db46025840adede75c4c671cc7c13b'}
+  - {seq: 0, role: markers, filename: assets/KR6w0027_000.markers.yaml, hash: 'sha256:f2e17aa3dfaca0c9f379b38ed9ffaf0bed7b1ff7e8f7681114fe28267d9fcd0f'}
+  - {seq: 1, role: markers, filename: assets/KR6w0027_001.markers.yaml, hash: 'sha256:32bdcd3c301d79d4e3553614d2d4f39c2b465c22b5f32eb731c18a332a0e407c'}
+  - {seq: 2, role: markers, filename: assets/KR6w0027_002.markers.yaml, hash: 'sha256:9296a420f0fd3069d93201159222b55cadca8fec6157a3e8c1ce50bbafeeb1cf'}
+  - {seq: 3, role: markers, filename: assets/KR6w0027_003.markers.yaml, hash: 'sha256:f13a3b353e72938edb9b14cca42be242bd3f277e5468232a31b9fe26757ceac1'}
+  - {seq: 4, role: markers, filename: assets/KR6w0027_004.markers.yaml, hash: 'sha256:408f4fa51f31042002c6b96197325ad0c198ea44cc1b31825cf38e35aec6675b'}
+  - {seq: 5, role: markers, filename: assets/KR6w0027_005.markers.yaml, hash: 'sha256:19a58540ef539c827ce516c953b8a9c72b6fe2e5f7f7d2a4a19bffb29d8d468e'}
+  - {seq: 6, role: markers, filename: assets/KR6w0027_006.markers.yaml, hash: 'sha256:3f5c6109a1e5554f26156e2002e91fca3107fc823a19b9ae26386c044606d2b9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -93,7 +94,4 @@ table_of_contents:
   label: 百法問󷨽聞書抄第六
   type: juan
   level: 1
-hash: sha256:cba2a495fcd9d769df2ddd210811af6d798231cc961efa66b28d7b252aa0558b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9110055a6a1788293509ef8fddecb2743100ce6592a207dc61830bba6c88090f
